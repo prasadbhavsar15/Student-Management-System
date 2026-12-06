@@ -107,10 +107,6 @@ Practice SQL queries.
 
 In Progress – Developing and improving the Student Management System by adding more functionalities.
 
-👨‍💻 Author
-
-Prasad Bhavsar
-
 Java Developer | Java Full Stack Learner
 
 ⭐ If you find this project useful, feel free to explore and share your feedback.
