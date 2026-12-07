@@ -6,8 +6,8 @@ public class DBConnection
 {
 	String driver = "oracle.jdbc.OracleDriver";
 	String url = "jdbc:oracle:thin:@localhost:1521:FREE";
-	String uname = "[Username]";
-	String pwd = "[Your Pasdword]";
+	String uname = "prasad";
+	String pwd = "prasad";
 	
 	 public Connection getCon()
 	{
