@@ -8,13 +8,13 @@ A console-based Java application for managing student records through JDBC and O
 - List all students
 - Use JDBC `PreparedStatement` and `ResultSet` for database operations
 
-## Technology
+## Technology Stack
 
 - Java and JDBC
 - Oracle Database / Oracle SQL
 - Eclipse or another Java IDE
 
-## Database setup
+## Database Setup
 
 Create the table in your Oracle schema:
 
@@ -31,7 +31,7 @@ CREATE TABLE StudentManagementSystemStudent (
 
 Add an Oracle JDBC driver compatible with your JDK to the project. Set your local JDBC URL, username, and password in `student_Management_System/src/student_Management_System/DBConnection.java`. Do not commit real credentials.
 
-## Run
+## Run an Example
 
 1. Clone the repository:
    ```bash
