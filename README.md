@@ -1,46 +1,22 @@
-# 🎓 Student Management System
+# Student Management System
 
-A console-based **Student Management System** built using **Core Java**, **JDBC**, and **Oracle Database** to manage student records efficiently through full CRUD operations and persistent database storage.
+A console-based Java application for managing student records through JDBC and Oracle Database. It supports creating, viewing, searching, updating, and deleting student records.
 
----
+## Features
 
-## 🚀 Features
-- **Add Student:** Insert new student records with personal and contact details.
-- **Update Student:** Modify existing student information by Student ID.
-- **Delete Student:** Remove student records safely from the database.
-- **Search Student:** Retrieve specific student details using `STUDENT_ID`.
-- **View All Students:** Display a formatted list of all registered students.
+- Add, update, delete, and search student records
+- List all students
+- Use JDBC `PreparedStatement` and `ResultSet` for database operations
 
----
+## Technology
 
-## 🛠️ Technologies Used
+- Java and JDBC
+- Oracle Database / Oracle SQL
+- Eclipse or another Java IDE
 
-| Technology | Purpose |
-| :--- | :--- |
-| **Core Java** | Application logic and OOP architecture |
-| **JDBC** | Database connectivity (`PreparedStatement`, `ResultSet`) |
-| **Oracle Database** | Relational data persistence |
-| **Oracle SQL** | Schema design and CRUD queries |
-| **Eclipse IDE** | Development environment |
+## Database setup
 
----
-
-## 📂 Project Structure
-```text
-Student-Management-System/
-├── src/
-│   └── student_Management_System/
-│       ├── Main.java            # Console menu and user input handling
-│       ├── DBConnection.java    # Oracle JDBC connection setup
-│       └── Student_InfoDB.java  # Database CRUD operations
-└── README.md
-```
-
----
-
-## 🗄️ Database Setup
-1. Install and start **Oracle Database**.
-2. Run the following SQL script to create the student table:
+Create the table in your Oracle schema:
 
 ```sql
 CREATE TABLE StudentManagementSystemStudent (
@@ -53,27 +29,16 @@ CREATE TABLE StudentManagementSystemStudent (
 );
 ```
 
-3. Add the **Oracle JDBC Driver (`ojdbc`)** to your project Build Path.
-4. Configure your local Oracle URL, username, and password in `DBConnection.java`.
+Add an Oracle JDBC driver compatible with your JDK to the project. Set your local JDBC URL, username, and password in `student_Management_System/src/student_Management_System/DBConnection.java`. Do not commit real credentials.
 
----
+## Run
 
-## ▶️ How to Run
-1. **Clone this repository:**
+1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/prasadbhavsar15/Student-Management-System.git
    ```
-2. **Import into Eclipse IDE** as an *Existing Java Project*.
-3. **Add the Oracle JDBC Driver** (`ojdbc8.jar` or `ojdbc11.jar`) to the Build Path.
-4. **Update database credentials** in `src/student_Management_System/DBConnection.java`.
-5. **Run `Main.java`** and follow the interactive console menu.
+2. Import `student_Management_System/` into Eclipse as an existing Java project.
+3. Configure the database and JDBC driver as described above.
+4. Run `student_Management_System/src/student_Management_System/Main.java`.
 
----
-
-## 💡 Technical Highlights & Planned Enhancements
-- **Implemented:** Modular separation between UI menu (`Main.java`), DB connection (`DBConnection.java`), and SQL execution (`Student_InfoDB.java`), using `PreparedStatement` to prevent SQL injection.
-- **Next Steps:** Adding input validation for email/phone formats, CSV export, and migrating the backend to **Spring Boot REST APIs**.
-
----
-
-⭐ *If you find this project helpful, feel free to star the repository!*
+This is a learning project; validate inputs and database configuration before using it with real data.
